@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="536" viewBox="0 0 985 536" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="15px">
+<style>
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.cc {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect x="0.5" y="0.5" width="984" height="535" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text xml:space="preserve" font-size="14px" fill="#24292f">
+<tspan x="22" y="34"></tspan>
+<tspan x="22" y="52">                   ::::;-;;-;;</tspan>
+<tspan x="22" y="70">                 ~~===+**+=+++==</tspan>
+<tspan x="22" y="88">               +***+*oo#o###oooo*+</tspan>
+<tspan x="22" y="106">              o#oo*+*+=~~~~====+**o</tspan>
+<tspan x="22" y="124">            ooo+-:,...     .    .:-+</tspan>
+<tspan x="22" y="142">            ++;..,,,,,,::::::::::;;:;</tspan>
+<tspan x="22" y="160">           ==~::;::;-;;:::::;::;-~~---</tspan>
+<tspan x="22" y="178">          ==~=~-;::::,,..,,,,,.,,::;-=~</tspan>
+<tspan x="22" y="196">          ~===~-;::;;-~~--;-;--~==~~~~~</tspan>
+<tspan x="22" y="214">          -=~~--~===+*###o+++*###*+++=-</tspan>
+<tspan x="22" y="232">         ~-~~--~=+++*o=oo*=;-oo**o+++~--</tspan>
+<tspan x="22" y="250">         #=+~-;::;-=++=~-;;.,-~~=+*=--;;</tspan>
+<tspan x="22" y="268">         -=+-~;,,.,,::,::,,  .;;;:;;::;;</tspan>
+<tspan x="22" y="286">         ;-;-~~;:,,,,;-~--~~-~=~~-;;;;-;</tspan>
+<tspan x="22" y="304">         -;;==~~==~~~~-;=oo####*--~~==~</tspan>
+<tspan x="22" y="322">          ;;=*=++++~==++~+++=++=====+*+</tspan>
+<tspan x="22" y="340">          ;:~*o***++o%o++=~==~+*o%#*+*o</tspan>
+<tspan x="22" y="358">           ;-*#o#o**o*~--;::::-=+*#oo%</tspan>
+<tspan x="22" y="376">           ;-=##%##o#o*=+o#####*+*##%</tspan>
+<tspan x="22" y="394">            ;-+#%%#####+~=*oo*=~+#%%*</tspan>
+<tspan x="22" y="412">             -=*o%%%%%%#o+====+o#%*~</tspan>
+<tspan x="22" y="430">       ~=++~--~+*o#%%%%%%%%###%%*~;;;;;;;</tspan>
+<tspan x="22" y="448">   ~~=+*o*ooo*+++*o##%%%%%%%%%#*;;;;;;;;;::::</tspan>
+<tspan x="22" y="466"> ~=+****ooooo####oooo###%%%%#o*++=~-;;;-;;;::::</tspan>
+<tspan x="22" y="484">+***ooo#oo######%%%%##o#####oo**++===~-;;;;;:::-</tspan>
+<tspan x="22" y="502">****ooooo########%%%@@%%###oo**o+++++==;,:::,::-</tspan>
+</text>
+<text xml:space="preserve" fill="#24292f">
+<tspan x="440" y="34">beni@ngwamah —————————————————————————————————————————————</tspan>
+<tspan x="440" y="52" class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc">: ........................ </tspan><tspan class="value">Founder &amp; CEO, Prem Deploy</tspan>
+<tspan x="440" y="70" class="cc">. </tspan><tspan class="key">Focus</tspan><tspan class="cc">: ...................... </tspan><tspan class="value">AI agents and AI deployment</tspan>
+<tspan x="440" y="88" class="cc">. </tspan><tspan class="key">Regions</tspan><tspan class="cc">: ............................. </tspan><tspan class="value">Europe, Africa, US</tspan>
+<tspan x="440" y="106" class="cc">. </tspan><tspan class="key">Education</tspan><tspan class="cc">: .................... </tspan><tspan class="value">MSc, University of Oxford</tspan>
+<tspan x="440" y="124" class="cc">. </tspan><tspan class="key">Scholarship</tspan><tspan class="cc">: ............. </tspan><tspan class="value">Black Academic Futures Scholar</tspan>
+<tspan x="440" y="142" class="cc">. </tspan><tspan class="key">Led</tspan><tspan class="cc">: ..................................... </tspan><tspan class="value">Oxford AI Labs</tspan>
+<tspan x="440" y="160" class="cc">. </tspan><tspan class="key">Previously</tspan><tspan class="cc">: ...... </tspan><tspan class="value">Y Combinator (Deep Interactions), Uber</tspan>
+<tspan x="440" y="178" class="cc">.</tspan>
+<tspan x="440" y="196" class="cc">. </tspan><tspan class="key">Languages.Code</tspan><tspan class="cc">: ............................. </tspan><tspan class="value">Python, SQL</tspan>
+<tspan x="440" y="214" class="cc">. </tspan><tspan class="key">Languages.Spoken</tspan><tspan class="cc">: .............. </tspan><tspan class="value">English, French, Lingala</tspan>
+<tspan x="440" y="232" class="cc">. </tspan><tspan class="key">Toolkit</tspan><tspan class="cc">: ........... </tspan><tspan class="value">Claude, OpenAI, Supabase, Cloudflare</tspan>
+<tspan x="440" y="250" class="cc">. </tspan><tspan class="key">Building</tspan><tspan class="cc">: ......................... </tspan><tspan class="value">agent-engineering-lab</tspan>
+<tspan x="440" y="268" class="cc">.</tspan>
+<tspan x="440" y="286">- Contact ————————————————————————————————————————————————</tspan>
+<tspan x="440" y="304" class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="cc">: .............................. </tspan><tspan class="value">beni@premdeploy.com</tspan>
+<tspan x="440" y="322" class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="cc">: .................................. </tspan><tspan class="value">beni-ngwamah</tspan>
+<tspan x="440" y="340" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="cc">: ....................................... </tspan><tspan class="value">B-ngwamah</tspan>
+</text>
+</svg>

@@ -1,8 +1,9 @@
-# Beni Ngwamah
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="terminal_dark.svg">
+  <img alt="Beni Ngwamah. Founder and CEO of Prem Deploy, building AI agents and AI deployments across Europe, Africa and the US. MSc, University of Oxford, Black Academic Futures Scholar. Led Oxford AI Labs. Previously Y Combinator (Deep Interactions) and Uber. Code: Python, SQL. Speaks English, French and Lingala. Contact: beni@premdeploy.com" src="terminal_light.svg">
+</picture>
 
-I build AI agents and help governments and companies put AI to work.
-
-I'm the founder and CEO of [Prem Deploy](https://premdeploy.com), an AI and digital transformation company working across Europe, Africa and the US. I have an MSc from the University of Oxford, where I was a Black Academic Futures Scholar and led Oxford AI Labs. I'm also ex-Y Combinator, where I worked on [Deep Interactions](https://www.deepinteractions.ai/), an AI tool for building collaborative teams, and ex-Uber.
+[beni@premdeploy.com](mailto:beni@premdeploy.com) · [LinkedIn](https://www.linkedin.com/in/beni-ngwamah/) · [Prem Deploy](https://premdeploy.com) · [Deep Interactions](https://www.deepinteractions.ai/)
 
 ## What I'm building
 
@@ -18,7 +19,3 @@ Client work lives in private repositories.
 ## How I build
 
 Business rules go in code, not in prompts. I measure an agent over many runs before I say it works, and I judge models by the cost of a finished job, not the price per token. Anything that can't be undone, like deleting an email or spending money, waits for a person to approve it.
-
-## Contact
-
-beni@premdeploy.com · [LinkedIn](https://www.linkedin.com/in/beni-ngwamah/)
